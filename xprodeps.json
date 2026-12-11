@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "catalog": "externpro/rapidjson",
+  "pins_sha256": "61c6ed1c1ff9af63f23fc0c2539387f9beee2adf0c90b0fd9e1d1bbe99793040",
+  "aliases": {"BZip2": "bzip2", "Boost": "boost", "CURL": "curl", "Ceres": "ceres-solver", "EXPAT": "libexpat", "Eigen3": "eigen", "GEOS": "geos", "GLEW": "glew", "GTest": "googletest", "HDF5": "hdf5", "Jasper": "jasper", "LibSSH2": "libssh2", "Libssh2": "libssh2", "Lua": "lua", "OpenSSL": "openssl", "Patch": "patch", "Protobuf": "protobuf", "ZLIB": "zlib", "wx": "wxWidgets", "wxwidgets": "wxWidgets"},
+  "nodes": {
+    "rapidjson": {"repo": "github.com/externpro/rapidjson", "tag": "xpv1.1.0-763.6", "manifest_sha256": "a46b08c48c230aae459b78e7a8ce00f0b104f74fa6fcb1f29b0e2e8845dd8a99", "origin": "catalog", "desc": "A fast JSON parser/generator for C++ with both SAX/DOM style API", "license": "[MIT](https://raw.githubusercontent.com/Tencent/rapidjson/master/license.txt 'MIT License')", "web": "http://Tencent.github.io/rapidjson/", "upstream": "github.com/Tencent/rapidjson", "xpdiff": "patch", "base": "v1.1.0-763"},
+    "googletest": {"repo": "github.com/externpro/googletest", "tag": "xpv1.16.0.7", "manifest_sha256": "174587136d51c177d7843e55e2fe5409a4ef3c5ab2b89eced583bc9ac3d218f1", "origin": "catalog", "desc": "GoogleTest - Google Testing and Mocking Framework", "license": "[BSD-3-Clause](https://github.com/google/googletest/blob/master/LICENSE 'BSD 3-Clause New or Revised License')", "web": "https://google.github.io/googletest/", "upstream": "github.com/google/googletest", "xpdiff": "patch", "base": "v1.16.0"},
+    "Threads": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043", "origin": "catalog", "desc": "Finds and determines the thread library of the system for multithreading support", "license": "[LGPL-2.1-or-later](https://spdx.org/licenses/LGPL-2.1-or-later.html 'GNU Lesser General Public License v2.1 or later')", "web": "https://cmake.org/cmake/help/latest/module/FindThreads.html", "xpdiff": "bin", "base": "v0"}
+  },
+  "edges": [
+    {"dependent": "rapidjson", "dependency": "googletest", "kind": "pvt_dep", "expected": {"repo": "github.com/externpro/googletest", "tag": "xpv1.16.0.7", "manifest_sha256": "174587136d51c177d7843e55e2fe5409a4ef3c5ab2b89eced583bc9ac3d218f1"}, "mismatch": false},
+    {"dependent": "googletest", "dependency": "Threads", "kind": "dep", "expected": {"repo": "github.com/externpro/Threads", "tag": "xpv1.0.4", "manifest_sha256": "0b2958ff43e4e370713bdf46c76cba4c5a295b47629945a776e0b5aabb837043"}, "mismatch": false}
+  ]
+}

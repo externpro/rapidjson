@@ -18,6 +18,9 @@
 #ifdef __GNUC__
 RAPIDJSON_DIAG_PUSH
 RAPIDJSON_DIAG_OFF(type-limits)
+#if !defined(__clang__) && RAPIDJSON_GNUC >= RAPIDJSON_VERSION_CODE(7,0,0)
+RAPIDJSON_DIAG_OFF(stringop-overflow)
+#endif
 #endif
 
 using namespace rapidjson::internal;
